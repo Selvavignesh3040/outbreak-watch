@@ -89,3 +89,17 @@ results/    metrics.json and drift_report.json from the run above
   data from third-party providers keeps the original providers' terms.
 - Case counts depend on how much each country tested and reported, so "surge" here means *reported* surge.
 - This is a learning project on historical data. It is **not** a public-health forecast or advice.
+
+## Screenshots
+
+### API Overview
+![API overview](screenshots/01-api-overview.webp)
+
+### Prediction Request
+![Prediction request](screenshots/02-prediction-request.webp)
+
+### Response Documentation
+![Response documentation](screenshots/03-response-docs.webp)
+
+### Validation Schema
+![Validation schema](screenshots/04-validation-schema.webp)
