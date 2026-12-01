@@ -1,0 +1,26 @@
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# Virtual environments
+.venv/
+venv/
+
+# Data
+data/
+*.csv
+*.parquet
+
+# Generated model artifacts
+artifacts/
+*.joblib
+
+# Testing and linting
+.pytest_cache/
+.ruff_cache/
+.coverage
+
+# Environment variables
+.env

@@ -1,0 +1,173 @@
+{
+  "trained_at": "2026-12-01T04:04:39+00:00",
+  "chosen_model": "gradient_boosting",
+  "threshold": 0.1886,
+  "rows": {
+    "train": 60041,
+    "validation": 30841,
+    "test": 81089
+  },
+  "periods": {
+    "train_end": "2021-06-30",
+    "validation_end": "2021-12-31",
+    "test_start": "2022-01-01",
+    "test_end": "2024-07-21"
+  },
+  "validation_by_model": {
+    "logistic_regression": {
+      "n": 30841,
+      "surge_rate": 0.27,
+      "auroc": 0.873,
+      "average_precision": 0.752,
+      "recall": 0.8,
+      "specificity": 0.781,
+      "precision": 0.575
+    },
+    "gradient_boosting": {
+      "n": 30841,
+      "surge_rate": 0.27,
+      "auroc": 0.906,
+      "average_precision": 0.797,
+      "recall": 0.8,
+      "specificity": 0.828,
+      "precision": 0.633
+    }
+  },
+  "test": {
+    "n": 81089,
+    "surge_rate": 0.18,
+    "auroc": 0.724,
+    "average_precision": 0.44,
+    "recall": 0.641,
+    "specificity": 0.634,
+    "precision": 0.277
+  },
+  "test_brier": 0.145,
+  "baseline_growth_rule_test": {
+    "n": 81089,
+    "surge_rate": 0.18,
+    "auroc": 0.676,
+    "average_precision": 0.278,
+    "recall": 0.77,
+    "specificity": 0.503,
+    "precision": 0.254
+  },
+  "test_by_continent": {
+    "Africa": {
+      "n": 6468,
+      "surge_rate": 0.155,
+      "auroc": 0.715,
+      "average_precision": 0.423,
+      "recall": 0.573,
+      "specificity": 0.736,
+      "precision": 0.285
+    },
+    "Asia": {
+      "n": 13800,
+      "surge_rate": 0.187,
+      "auroc": 0.811,
+      "average_precision": 0.568,
+      "recall": 0.692,
+      "specificity": 0.721,
+      "precision": 0.363
+    },
+    "Europe": {
+      "n": 30652,
+      "surge_rate": 0.169,
+      "auroc": 0.724,
+      "average_precision": 0.405,
+      "recall": 0.721,
+      "specificity": 0.557,
+      "precision": 0.249
+    },
+    "North America": {
+      "n": 16176,
+      "surge_rate": 0.182,
+      "auroc": 0.69,
+      "average_precision": 0.411,
+      "recall": 0.561,
+      "specificity": 0.66,
+      "precision": 0.269
+    },
+    "Oceania": {
+      "n": 8086,
+      "surge_rate": 0.206,
+      "auroc": 0.645,
+      "average_precision": 0.347,
+      "recall": 0.512,
+      "specificity": 0.656,
+      "precision": 0.279
+    },
+    "South America": {
+      "n": 5907,
+      "surge_rate": 0.202,
+      "auroc": 0.723,
+      "average_precision": 0.523,
+      "recall": 0.615,
+      "specificity": 0.625,
+      "precision": 0.294
+    }
+  },
+  "calibration_test": [
+    {
+      "range": "0.0-0.1",
+      "n": 38260,
+      "predicted": 0.025,
+      "observed": 0.09
+    },
+    {
+      "range": "0.1-0.2",
+      "n": 10325,
+      "predicted": 0.148,
+      "observed": 0.195
+    },
+    {
+      "range": "0.2-0.3",
+      "n": 9442,
+      "predicted": 0.248,
+      "observed": 0.187
+    },
+    {
+      "range": "0.3-0.4",
+      "n": 7514,
+      "predicted": 0.347,
+      "observed": 0.181
+    },
+    {
+      "range": "0.4-0.5",
+      "n": 4750,
+      "predicted": 0.446,
+      "observed": 0.201
+    },
+    {
+      "range": "0.5-0.6",
+      "n": 3111,
+      "predicted": 0.545,
+      "observed": 0.266
+    },
+    {
+      "range": "0.6-0.7",
+      "n": 2026,
+      "predicted": 0.646,
+      "observed": 0.341
+    },
+    {
+      "range": "0.7-0.8",
+      "n": 1384,
+      "predicted": 0.748,
+      "observed": 0.387
+    },
+    {
+      "range": "0.8-0.9",
+      "n": 1441,
+      "predicted": 0.85,
+      "observed": 0.564
+    },
+    {
+      "range": "0.9-1.0",
+      "n": 2836,
+      "predicted": 0.958,
+      "observed": 0.778
+    }
+  ]
+}

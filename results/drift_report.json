@@ -1,0 +1,22 @@
+{
+  "reference": "up to 2021-06-30 (60,083 rows)",
+  "recent": "2023-08-05 to 2024-08-04 (11,787 rows)",
+  "psi": {
+    "cases": 0.448,
+    "growth_7d": 0.012,
+    "growth_28d": 0.024,
+    "volatility_28d": 0.015,
+    "stringency_index": null,
+    "vaccinated": 8.282,
+    "reproduction_rate": null
+  },
+  "status": {
+    "cases": "large",
+    "growth_7d": "ok",
+    "growth_28d": "ok",
+    "volatility_28d": "ok",
+    "stringency_index": "no longer reported",
+    "vaccinated": "large",
+    "reproduction_rate": "no longer reported"
+  }
+}
